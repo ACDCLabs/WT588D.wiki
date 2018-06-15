@@ -1,1 +1,1 @@
-Write: TJWi (i suck and lazy.)
+Writer: TJWi (i suck and lazy.)
