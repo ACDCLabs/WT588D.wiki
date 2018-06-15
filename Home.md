@@ -93,7 +93,7 @@ Step 6:
 
 Download and unzip the following file from the link provided
 
-File: Processing version 2.2.1 (19 May 2014) (Other version don't worked)
+File: Processing version 2.2.1 (19 May 2014) (Other version don't work)
 
 Link: https://processing.org/download/?processing
 
