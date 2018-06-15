@@ -8,7 +8,7 @@ I would really like to write a detail step by step guide to get anyone up to the
 
 You will need to download 2 programs for the following steps:
 
-Create .wav files with Audacity and export as a 22khz Wav File.
+Create .wav files with Audacity and export as a 22kHz Wav File.
 https://sourceforge.net/projects/audacity/
 
 Create .bin file to be upload to your WT588D.
